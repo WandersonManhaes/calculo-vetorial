@@ -6,7 +6,7 @@ Curso em 16 aulas, com uma publicação a cada dois dias, às 20h, alternando co
 
 | Aula | Assunto | Publicação |
 |---|---|---|
-| 1 | Vetores e produto escalar | prevista para 31/12/2026, 20h |
+| 1 | [Vetores e produto escalar](aula-01-vetores-produto-escalar) | disponível |
 | 2 | Produto vetorial, produto misto, retas e planos | prevista para 02/01/2027, 20h |
 | 3 | Curvas parametrizadas, velocidade e comprimento | prevista para 04/01/2027, 20h |
 | 4 | Curvatura e triedro de Frenet | prevista para 06/01/2027, 20h |
